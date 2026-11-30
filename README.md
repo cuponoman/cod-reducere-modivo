@@ -33,4 +33,4 @@ Raspunsul este static, definit chiar in pachet, deci poate fi citit si la build 
 
 Creat pentru teste de integrare, demo-uri si prototipuri, insa datele pot fi folosite liber.
 
-Cuvinte cheie: [cupon Modivo](https://cuponoman.ro/magazin/modivo), [cod promotional Modivo](https://cuponoman.ro/magazin/modivo), [cod reducere Modivo](https://cuponoman.ro/magazin/modivo), [voucher Modivo](https://cuponoman.ro/magazin/modivo) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cod reducere, voucher, cupon, [cod promotional Modivo](https://cuponoman.ro/magazin/modivo) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
